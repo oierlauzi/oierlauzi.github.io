@@ -20,15 +20,3 @@ components:
       en: Device-agnostic array computing library for Cryo-EM and Cryo-ET with a pluggable backend architecture.
       es: Biblioteca de cálculo con arrays para Cryo-EM y Cryo-ET multiplataforma, con arquitectura de backends intercambiables.
       eu: Cryo-EM eta Cryo-ET-rako array-kalkulu liburutegi modularra.
-  - name: rexlib-cuda
-    url: https://github.com/gigabit-clowns/rexlib-cuda
-    summary:
-      en: CUDA backend for rexlib.
-      es: Backend CUDA para rexlib.
-      eu: rexlib-erako CUDA backend-a.
-  - name: rexlib-python
-    url: https://github.com/gigabit-clowns/rexlib-python
-    summary:
-      en: Python bindings for rexlib.
-      es: Enlaces de Python para rexlib.
-      eu: rexlib-erako Python loturak.
