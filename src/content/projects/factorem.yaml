@@ -8,3 +8,10 @@ summary:
   eu: Cryo-EM-erako heterogeneotasun-analisi algoritmo azkar eta sendoa.
 tech: [Python]
 primaryUrl: https://github.com/oierlauzi/factorem
+components:
+  - name: scipion-em-factorem
+    url: https://github.com/oierlauzi/scipion-em-factorem
+    summary:
+      en: Scipion plugin exposing FactorEM as a protocol.
+      es: Complemento de Scipion que expone FactorEM como protocolo.
+      eu: FactorEM Scipion-en protokolo gisa eskaintzen duen plugina.

@@ -7,3 +7,10 @@ summary:
   eu: Partikulen hautaketa Cryo-ET-ko inklinazio-serieetan.
 tech: [Python]
 primaryUrl: https://github.com/oierlauzi/parapick
+components:
+  - name: scipion-em-parapick
+    url: https://github.com/oierlauzi/scipion-em-parapick
+    summary:
+      en: Scipion plugin exposing parapick as a protocol.
+      es: Complemento de Scipion que expone parapick como protocolo.
+      eu: parapick Scipion-en protokolo gisa eskaintzen duen plugina.

@@ -14,4 +14,4 @@ components:
     summary:
       en: Scipion plugin exposing sinovar as a protocol.
       es: Complemento de Scipion que expone sinovar como protocolo.
-      eu: sinovar eskaintzen Scipion bidez eskaintzeko plugina.
+      eu: sinovar Scipion-en protokolo gisa eskaintzen duen plugina.

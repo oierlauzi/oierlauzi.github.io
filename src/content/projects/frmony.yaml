@@ -1,0 +1,17 @@
+name: frmony
+kind: research
+status: active
+featured: true
+summary:
+  en: Ab-initio subtomogram averaging, by fast rotational matching and orthogonal group synchronization.
+  es: Promediado de subtomogramas ab initio mediante emparejamiento rotacional rápido y sincronización de grupos ortogonales.
+  eu: Subtomogramen batez besteko ab initio, errotazio-parekatze azkarraren eta talde ortogonalen sinkronizazioaren bidez.
+tech: [Python, PyTorch]
+primaryUrl: https://github.com/oierlauzi/frmony
+components:
+  - name: scipion-em-frmony
+    url: https://github.com/oierlauzi/scipion-em-frmony
+    summary:
+      en: Scipion plugin exposing frmony as a protocol.
+      es: Complemento de Scipion que expone frmony como protocolo.
+      eu: frmony Scipion-en protokolo gisa eskaintzen duen plugina.
