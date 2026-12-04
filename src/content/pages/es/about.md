@@ -23,9 +23,9 @@ software llamado *Cenital*. Estaba construido sobre *Zuazo*, una biblioteca
 modular de procesado de vídeo en tiempo real que había escrito en mi tiempo
 libre durante la carrera. Esos intereses nunca se fueron. El trabajo que más me
 gusta sigue reuniendo la computación de alto rendimiento, los gráficos por
-ordenador y el procesado de imagen. Disfruto sobre todo de un problema que tiene
-una interpretación geométrica, algo que puedo imaginar y representar, no solo
-calcular.
+ordenador y el procesado de imagen. Disfruto especialmente resolviendo problemas
+computacionales que tienen una interpretación geométrica, algo que puedo imaginar
+y representar, no solo calcular.
 
 Fuera del trabajo soy aficionado al ferrocarril. Soy voluntario en la Asociación
 de Amigos del Ferrocarril de Madrid, donde ayudo en la medida que puedo a
