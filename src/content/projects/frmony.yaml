@@ -6,7 +6,7 @@ summary:
   en: Ab-initio subtomogram averaging, by fast rotational matching and orthogonal group synchronization.
   es: Promediado de subtomogramas ab initio mediante emparejamiento rotacional rápido y sincronización de grupos ortogonales.
   eu: Subtomogramen batez besteko ab initio, errotazio-parekatze azkarraren eta talde ortogonalen sinkronizazioaren bidez.
-tech: [Python, PyTorch]
+tech: [Python, JAX]
 primaryUrl: https://github.com/oierlauzi/frmony
 components:
   - name: scipion-em-frmony
