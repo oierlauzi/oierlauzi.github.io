@@ -30,7 +30,7 @@ y representar, no solo calcular.
 Fuera del trabajo soy aficionado al ferrocarril. Soy voluntario en la Asociación
 de Amigos del Ferrocarril de Madrid, donde ayudo en la medida que puedo a
 conservar el *Tren de los 80*. La electrónica y los ordenadores antiguos son
-otra debilidad, sobre todo las estaciones de trabajo RISC de los noventa. Por
+mi otra debilidad, sobre todo las estaciones de trabajo RISC de los noventa. Por
 eso tengo una pequeña colección de máquinas Silicon Graphics con las que sigo
 trasteando. Todavía pueden ejecutar el software de biología estructural de su
 época.
