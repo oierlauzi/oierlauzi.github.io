@@ -18,9 +18,9 @@
     eu: Sistemak
   items: []
   note:
-    en: Daily GNU/Linux user since 2012; two years as helping as a sysadmin for the Biocomputing Unit's HPC nodes, workstations and network
-    es: Usuario diario de GNU/Linux desde 2012; dos años colaborando como administrador de los nodos HPC, las estaciones de trabajo y la red de la Biocomputing Unit
-    eu: Eguneroko GNU/Linux erabiltzailea 2012tik; bi urtez Biocomputing Unit-eko HPC nodoen, lan-estazioen eta sarearen administratzaile lanetan laguntzen.
+    en: Daily GNU/Linux user since 2012; one year helping as a sysadmin for the Biocomputing Unit's HPC nodes, workstations and network
+    es: Usuario diario de GNU/Linux desde 2012; un año colaborando como administrador de los nodos HPC, las estaciones de trabajo y la red de la Biocomputing Unit
+    eu: Eguneroko GNU/Linux erabiltzailea 2012tik; urtebetez Biocomputing Unit-eko HPC nodoen, lan-estazioen eta sarearen administratzaile lanetan laguntzen.
 
 - id: cryoem
   order: 3
