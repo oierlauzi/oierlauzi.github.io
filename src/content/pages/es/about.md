@@ -1,7 +1,7 @@
 ---
 title: "Sobre mí"
 description: "Doctorando en la Biocomputing Unit del CNB-CSIC, trabajando en procesado de imagen para Cryo-EM y Cryo-ET."
-lead: "Soy doctorando en la Biocomputing Unit del CNB-CSIC, bajo la supervisión del Prof. Carlos Óscar Sorzano y de José Luis Vilas. Desarrollo métodos de procesado de imagen para Cryo-EM y Cryo-ET."
+lead: "Doctorando en la Biocomputing Unit del CNB-CSIC, bajo la supervisión del Prof. Carlos Óscar Sorzano y de José Luis Vilas. Desarrollo métodos de procesado de imagen para Cryo-EM y Cryo-ET."
 ---
 
 Crecí en Gernika-Lumo, en Bizkaia, aunque ahora vivo en Madrid. Actualmente soy

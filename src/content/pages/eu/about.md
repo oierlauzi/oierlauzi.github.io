@@ -1,7 +1,7 @@
 ---
 title: "Niri buruz"
 description: "Doktoregaia CNB-CSIC-eko Biocomputing Unit-en, Cryo-EM eta Cryo-ET irudi-prozesaketan lanean."
-lead: "Doktoregaia naiz CNB-CSIC zentroko Biocomputing Unit-en, Carlos Óscar Sorzano irakaslearen eta José Luis Vilasen zuzendaritzapean. Cryo-EM eta Cryo-ET-rako irudi-prozesaketa metodoak garatzen ditut."
+lead: "Doktoregaia CNB-CSIC zentroko Biocomputing Unit-en, Carlos Óscar Sorzano irakaslearen eta José Luis Vilasen zuzendaritzapean. Cryo-EM eta Cryo-ET-rako irudi-prozesaketa metodoak garatzen ditut."
 ---
 
 Gernika-Lumon jaio eta hazi nintzen baina orain Madrilen bizi naiz. Gaur egun

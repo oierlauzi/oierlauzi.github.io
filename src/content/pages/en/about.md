@@ -1,7 +1,7 @@
 ---
 title: "About me"
 description: "PhD student at the Biocomputing Unit, CNB-CSIC, working on Cryo-EM and Cryo-ET image processing."
-lead: "I am a PhD student at the Biocomputing Unit of the CNB-CSIC, supervised by Prof. Carlos Óscar Sorzano and José Luis Vilas. I develop image processing methods for Cryo-EM and Cryo-ET."
+lead: "PhD student at the Biocomputing Unit of the CNB-CSIC, supervised by Prof. Carlos Óscar Sorzano and José Luis Vilas. I develop image processing methods for Cryo-EM and Cryo-ET."
 ---
 
 I grew up in Gernika-Lumo, in Bizkaia, and now live in Madrid. I am currently a
