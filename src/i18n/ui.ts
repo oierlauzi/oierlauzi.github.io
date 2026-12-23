@@ -39,6 +39,7 @@ export interface UIStrings {
   'cv.education': string;
   'cv.experience': string;
   'cv.internships': string;
+  'cv.teaching': string;
   'cv.awards': string;
   'cv.skills': string;
   'cv.languages': string;
@@ -101,6 +102,7 @@ export const UI: Record<Locale, UIStrings> = {
     'cv.education': 'Education',
     'cv.experience': 'Experience',
     'cv.internships': 'Scholarships and internships',
+    'cv.teaching': 'Teaching',
     'cv.awards': 'Awards',
     'cv.skills': 'Skills',
     'cv.languages': 'Languages',
@@ -159,6 +161,7 @@ export const UI: Record<Locale, UIStrings> = {
     'cv.education': 'Formación',
     'cv.experience': 'Experiencia',
     'cv.internships': 'Becas y prácticas',
+    'cv.teaching': 'Docencia',
     'cv.awards': 'Premios',
     'cv.skills': 'Competencias',
     'cv.languages': 'Idiomas',
@@ -217,6 +220,7 @@ export const UI: Record<Locale, UIStrings> = {
     'cv.education': 'Prestakuntza',
     'cv.experience': 'Esperientzia',
     'cv.internships': 'Bekak eta praktikak',
+    'cv.teaching': 'Irakaskuntza',
     'cv.awards': 'Sariak',
     'cv.skills': 'Gaitasunak',
     'cv.languages': 'Hizkuntzak',
