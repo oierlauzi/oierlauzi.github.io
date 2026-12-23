@@ -35,7 +35,7 @@ const ORCID_WORKS = `https://pub.orcid.org/v3.0/${PERSON.orcid}/works`;
 interface InputEntry {
   id: string;
   doi: string;
-  type: 'journal' | 'conference';
+  type: 'journal' | 'chapter' | 'conference';
   preprintDoi?: string;
 }
 

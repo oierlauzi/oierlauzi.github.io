@@ -2,7 +2,7 @@
 # truth for *which* works are mine; `npm run sync:publications` fetches the
 # metadata for each DOI and writes publications.generated.json.
 #
-# ORCID cannot do the discovering: it currently holds 1 of these 4, and
+# ORCID cannot do the discovering: it currently holds 1 of these 5, and
 # Crossref's `filter=orcid:` returns nothing because no publisher deposited
 # the ORCID. The sync reports that drift in both directions instead.
 
@@ -15,6 +15,10 @@
 - id: distinguishable-classes
   doi: 10.1107/s2059798325007831
   type: journal
+
+- id: cryoet-validation-chapter
+  doi: 10.1016/b978-0-443-18829-9.00009-8
+  type: chapter
 
 - id: isbi-2024-alignment
   doi: 10.1109/isbi56570.2024.10635352

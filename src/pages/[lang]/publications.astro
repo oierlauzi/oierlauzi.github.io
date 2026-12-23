@@ -27,17 +27,24 @@ function linkLabel(p: { url: string | null; type: string }): string {
   return t('pub.link');
 }
 
+const SCHEMA_TYPES = {
+  journal: 'ScholarlyArticle',
+  chapter: 'Chapter',
+  conference: 'ScholarlyArticle',
+  thesis: 'Thesis',
+} as const;
+
 // Publication titles, venues and author names are never translated — they are
 // quoted, not localised. Only the group headings and link labels come from the
 // UI dictionary.
 const jsonLd = {
   '@context': 'https://schema.org',
   '@graph': publications.map((p) => ({
-    '@type': p.type === 'thesis' ? 'Thesis' : 'ScholarlyArticle',
+    '@type': SCHEMA_TYPES[p.type],
     name: p.titleText,
     author: p.authors.map((a) => ({ '@type': 'Person', name: a.name })),
     datePublished: p.month ? `${p.year}-${p.month}` : p.year,
-    ...(p.venue ? { isPartOf: { '@type': 'Periodical', name: p.venue } } : {}),
+    ...(p.venue ? { isPartOf: { '@type': p.type === 'chapter' ? 'Book' : 'Periodical', name: p.venue } } : {}),
     ...(p.url ? { url: p.url, sameAs: p.url } : {}),
     inLanguage: p.language ?? 'en',
   })),

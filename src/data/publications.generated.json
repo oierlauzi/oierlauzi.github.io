@@ -118,6 +118,81 @@
     "preprintUrl": null
   },
   {
+    "id": "cryoet-validation-chapter",
+    "doi": "10.1016/b978-0-443-18829-9.00009-8",
+    "type": "chapter",
+    "title": "Validation methods in cryo-electron tomography",
+    "titleText": "Validation methods in cryo-electron tomography",
+    "authors": [
+      {
+        "name": "F.P. de Isidro-Gómez",
+        "self": false
+      },
+      {
+        "name": "J.L. Vilas",
+        "self": false
+      },
+      {
+        "name": "E. Fernández-Giménez",
+        "self": false
+      },
+      {
+        "name": "O. L. Zarrabeitia",
+        "self": true
+      },
+      {
+        "name": "D. Marchán",
+        "self": false
+      },
+      {
+        "name": "M. Iceta",
+        "self": false
+      },
+      {
+        "name": "D. Herreros",
+        "self": false
+      },
+      {
+        "name": "P. Conesa",
+        "self": false
+      },
+      {
+        "name": "Y.C. Fonseca",
+        "self": false
+      },
+      {
+        "name": "J. Jiménez de la Morena",
+        "self": false
+      },
+      {
+        "name": "A. Cuervo",
+        "self": false
+      },
+      {
+        "name": "P. Losana",
+        "self": false
+      },
+      {
+        "name": "C.O.S. Sorzano",
+        "self": false
+      },
+      {
+        "name": "J.M. Carazo",
+        "self": false
+      }
+    ],
+    "venue": "Cryo-electron Tomography",
+    "venueShort": null,
+    "volume": null,
+    "issue": null,
+    "pages": "217-256",
+    "year": "2025",
+    "month": null,
+    "publisher": "Elsevier",
+    "url": "https://doi.org/10.1016/b978-0-443-18829-9.00009-8",
+    "preprintUrl": null
+  },
+  {
     "id": "isbi-2024-alignment",
     "doi": "10.1109/isbi56570.2024.10635352",
     "type": "conference",

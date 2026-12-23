@@ -50,6 +50,7 @@ export interface UIStrings {
   'cv.honours.other': string;
 
   'pub.journal': string;
+  'pub.chapter': string;
   'pub.conference': string;
   'pub.thesis': string;
   'pub.preprint': string;
@@ -109,6 +110,7 @@ export const UI: Record<Locale, UIStrings> = {
     'cv.honours.other': 'Honours in {count} subjects ({credits} of {total} ECTS)',
 
     'pub.journal': 'Journal articles',
+    'pub.chapter': 'Book chapters',
     'pub.conference': 'Conference proceedings',
     'pub.thesis': 'Theses',
     'pub.preprint': 'Preprint',
@@ -166,6 +168,7 @@ export const UI: Record<Locale, UIStrings> = {
     'cv.honours.other': 'Matrícula de Honor en {count} asignaturas ({credits} de {total} ECTS)',
 
     'pub.journal': 'Artículos en revista',
+    'pub.chapter': 'Capítulos de libro',
     'pub.conference': 'Actas de congreso',
     'pub.thesis': 'Tesis',
     'pub.preprint': 'Preprint',
@@ -223,6 +226,7 @@ export const UI: Record<Locale, UIStrings> = {
     'cv.honours.other': 'Ohorezko matrikula {count} irakasgaitan ({credits} ECTS, {total}etik)',
 
     'pub.journal': 'Aldizkari-artikuluak',
+    'pub.chapter': 'Liburu-kapituluak',
     'pub.conference': 'Kongresuko aktak',
     'pub.thesis': 'Tesiak',
     'pub.preprint': 'Preprinta',
