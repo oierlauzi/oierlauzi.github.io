@@ -2,7 +2,7 @@ import { getCollection } from 'astro:content';
 import { sanitizeTitle } from './sanitize';
 import { toAuthor } from './names';
 
-export type PublicationType = 'journal' | 'conference' | 'thesis';
+export type PublicationType = 'journal' | 'chapter' | 'conference' | 'thesis';
 
 /**
  * One shape for both sources — Crossref-enriched entries and the hand-written
@@ -83,7 +83,7 @@ export async function getPublications(): Promise<Publication[]> {
 }
 
 /** Section order on the page: peer-reviewed work first, theses last. */
-export const TYPE_ORDER = ['journal', 'conference', 'thesis'] as const;
+export const TYPE_ORDER = ['journal', 'chapter', 'conference', 'thesis'] as const;
 
 export function byType(publications: Publication[], type: PublicationType): Publication[] {
   return publications.filter((p) => p.type === type);

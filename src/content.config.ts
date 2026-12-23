@@ -98,7 +98,7 @@ const publications = defineCollection({
   loader: file('src/data/publications.generated.json'),
   schema: z.object({
     doi: z.string(),
-    type: z.enum(['journal', 'conference']),
+    type: z.enum(['journal', 'chapter', 'conference']),
     title: z.string(),
     titleText: z.string(),
     authors: z.array(z.object({ name: z.string(), self: z.boolean() })),
@@ -119,7 +119,7 @@ const publications = defineCollection({
 const publicationsExtra = defineCollection({
   loader: file('src/data/publications-extra.yaml'),
   schema: z.object({
-    type: z.enum(['journal', 'conference', 'thesis']),
+    type: z.enum(['journal', 'chapter', 'conference', 'thesis']),
     title: z.string(),
     authors: z.array(z.string()),
     venue: z.string(),
