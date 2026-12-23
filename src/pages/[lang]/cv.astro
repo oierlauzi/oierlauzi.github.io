@@ -27,6 +27,7 @@ const ongoing = t('date.ongoing');
 const experience = (await getCollection('experience')).sort((a, b) => byPeriodDesc(a.data, b.data));
 const education = (await getCollection('education')).sort((a, b) => byPeriodDesc(a.data, b.data));
 const internships = (await getCollection('internships')).sort((a, b) => byPeriodDesc(a.data, b.data));
+const teaching = (await getCollection('teaching')).sort((a, b) => byPeriodDesc(a.data, b.data));
 const awards = (await getCollection('awards')).sort((a, b) => byDateDesc(a.data, b.data));
 const skills = (await getCollection('skills')).sort((a, b) => byOrder(a.data, b.data));
 const languages = (await getCollection('languages')).sort((a, b) => byOrder(a.data, b.data));
@@ -123,6 +124,27 @@ const title = t('nav.cv');
     <p class="cv-pubs__more meta print-hide">
       <a href={localePath(locale, 'publications')}>{t('cv.publications')} →</a>
     </p>
+  </CvSection>
+
+  <CvSection title={t('cv.teaching')} id="teaching">
+    {
+      teaching.map((e) => (
+        <CvEntry
+          locale={locale}
+          ongoingLabel={ongoing}
+          title={e.data.title}
+          organisation={e.data.organisation}
+          unit={e.data.unit}
+          location={e.data.location}
+          period={e.data.period}
+          distinctions={e.data.distinctions}
+          bullets={e.data.bullets}
+          url={e.data.url}
+          inPdf={e.data.inPdf}
+          pdfBullets={e.data.pdfBullets}
+        />
+      ))
+    }
   </CvSection>
 
   <CvSection title={t('cv.awards')} id="awards">

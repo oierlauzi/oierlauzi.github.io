@@ -57,8 +57,8 @@ export const honoursSchema = z.object({
 export type Honours = z.infer<typeof honoursSchema>;
 
 /**
- * Shared by `education`, `experience`, `internships` and `volunteering` —
- * four collections for the price of one schema.
+ * Shared by `education`, `experience`, `internships`, `teaching` and
+ * `volunteering` — five collections for the price of one schema.
  *
  * Organisation names are proper nouns and stay untranslated; titles, bullets
  * and distinctions are localized.

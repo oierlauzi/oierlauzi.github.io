@@ -1,0 +1,20 @@
+# Courses and workshops taught. Course names are the organiser's own and stay
+# untranslated. Bullets state what was actually taught, which can differ from
+# the published agenda.
+
+- id: i2pc-cryoet-2026
+  title:
+    en: Instructor, I2PC-Instruct Course on Electron Tomography and Subtomogram Averaging
+    es: Instructor, I2PC-Instruct Course on Electron Tomography and Subtomogram Averaging
+    eu: Irakaslea, I2PC-Instruct Course on Electron Tomography and Subtomogram Averaging
+  organisation: Centro Nacional de Biotecnología (CNB-CSIC)
+  unit: Instruct Image Processing Center (I2PC)
+  location: Madrid
+  period:
+    start: '2026-12'
+    end: '2026-12'
+  bullets:
+    - en: Taught the full-day session on subtomogram averaging
+      es: Impartición de la jornada completa dedicada al promediado de subtomogramas
+      eu: Subtomogramen batezbestekoari buruzko egun osoko saioa
+  url: https://i2pc.es/i2pc-instruct-course-on-electron-tomography-and-subtomogram-averaging-madrid-december-15-18-2026/

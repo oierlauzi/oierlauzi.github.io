@@ -28,6 +28,11 @@ const internships = defineCollection({
   schema: positionSchema,
 });
 
+const teaching = defineCollection({
+  loader: file('src/data/cv/teaching.yaml'),
+  schema: positionSchema,
+});
+
 const volunteering = defineCollection({
   loader: file('src/data/cv/volunteering.yaml'),
   schema: positionSchema,
@@ -189,6 +194,7 @@ export const collections = {
   education,
   experience,
   internships,
+  teaching,
   volunteering,
   awards,
   skills,
